@@ -37,9 +37,8 @@ class TitanChromePilot < Formula
            at chrome://extensions (Developer Mode -> Load unpacked) or install from Chrome Web Store.
         2. Enable zero-paste Native Messaging auto-pairing:
              titan-chrome-pilot install-native-host
-        3. Register in your MCP client:
-             titan-chrome-pilot install-antigravity
-             titan-chrome-pilot install-pi
+        3. Register as a standard Stdio MCP server in any MCP client:
+             command: "titan-chrome-pilot", args: ["mcp"]
     EOS
   end
 
