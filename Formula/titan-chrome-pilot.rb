@@ -3,26 +3,26 @@
 class TitanChromePilot < Formula
   desc "Lightweight pure-Rust MCP bridge & Native Messaging host for Titan Chrome Pilot"
   homepage "https://github.com/gamesci-lite/titan-chrome-pilot-releases"
-  version "1.0.0-rc.3"
+  version "1.0.0-rc.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.0.0-rc.3/titan-chrome-pilot-aarch64-apple-darwin.tar.gz"
-      sha256 "0a8ed86d8bf9901f08f2b8bf7d89d1a1679e78a2f64c145b261aed9ca5be726a"
+      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.0.0-rc.4/titan-chrome-pilot-aarch64-apple-darwin.tar.gz"
+      sha256 "9fdb994b84e6fcf9102d3db2b25f0c4c84f192d18fc6b8b62777dca3496e25a8"
     else
-      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.0.0-rc.3/titan-chrome-pilot-x86_64-apple-darwin.tar.gz"
-      sha256 "3306c43a3bc041a3659c7b2f40f7c93dad17228d225444c63ca171e827907744"
+      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.0.0-rc.4/titan-chrome-pilot-x86_64-apple-darwin.tar.gz"
+      sha256 "cab21416a0403f3ec77015a9a4e9d0c2d2558772000f40289a907849af9d3437"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.0.0-rc.3/titan-chrome-pilot-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "06a5f928ffd230c979c1563d9feee82b201da8e464ef9cddb92f4ff3b8967e57"
+      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.0.0-rc.4/titan-chrome-pilot-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9f00de9af1a74ff98acd0ff0792a18d9ad6b5f8402bd6acbda689dbbb38c73c0"
     else
-      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.0.0-rc.3/titan-chrome-pilot-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d0e8325947c3ecc3822ae0365642367cd8eee82d896ba4592258c5486fd3bf6c"
+      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.0.0-rc.4/titan-chrome-pilot-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "06cefa3315df518c7a538ce638bb806d3e5b61c1bcc702d542226dfaa692da23"
     end
   end
 
