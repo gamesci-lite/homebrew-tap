@@ -3,26 +3,26 @@
 class TitanChromePilot < Formula
   desc "Lightweight pure-Rust MCP bridge & Native Messaging host for Titan Chrome Pilot"
   homepage "https://github.com/gamesci-lite/titan-chrome-pilot-releases"
-  version "1.1.0"
+  version "1.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.1.0/titan-chrome-pilot-aarch64-apple-darwin.tar.gz"
-      sha256 "4772990771d6c2a99e392d62c85ff93465daeebe6c92e3d412377b0cb6171abb"
+      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.1.1/titan-chrome-pilot-aarch64-apple-darwin.tar.gz"
+      sha256 "9c4fe261f829b3125c6e8e8e90db197f8a454d76abbdbc9ed6722652db02545e"
     else
-      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.1.0/titan-chrome-pilot-x86_64-apple-darwin.tar.gz"
-      sha256 "061e6afdabe9d9827b55e6f4be8913c66fac17e6204b32ab2f02597de91418ac"
+      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.1.1/titan-chrome-pilot-x86_64-apple-darwin.tar.gz"
+      sha256 "10f964ef81823efd4496b072b11835513b71d73e440c676247bacaf9f84672ee"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.1.0/titan-chrome-pilot-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fffa5ac0a13be1df14c315b5ae996b3195aac458870b4649cb25a9a68db6fcb5"
+      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.1.1/titan-chrome-pilot-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8c0e3c865b71f61eb900c1ef80c40e716f6530de4b88e5a253656054496d2d1e"
     else
-      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.1.0/titan-chrome-pilot-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fa2ba1b45d0a107fc6fe0d0378f5626bc320c6e2eab0a57cedbed350bd2970f2"
+      url "https://github.com/gamesci-lite/titan-chrome-pilot-releases/releases/download/v1.1.1/titan-chrome-pilot-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c73bcdd6d60ccd0a7beba02b80e1531fd6f1bdec4df4618dd655a072a7aa810c"
     end
   end
 
